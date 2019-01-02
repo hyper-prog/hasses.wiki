@@ -6,4 +6,4 @@ Most SSE example uses server side codes holds a connection to each client. It is
 
 The daemon has a rich logging and client tracking possibility, it can receive commands on the control FIFO file, while the output is written to the log file. 
 
-![](http://hyperprog.com/hasses/architecture.png)
+![](https://github.com/hyper-prog/hasses/raw/master/images/architecture.png)
